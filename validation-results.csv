@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal case: load supplied practice data,24 records loaded; status values include pending/open/closed,"24 records loaded; statuses=['closed', 'open', 'pending']",PASS,validation-evidence.txt; practice-data.csv
+T02,Status filter: select pending,Only pending records shown,10 pending records; all filtered records have status=pending,PASS,validation-evidence.txt; dashboard status filter
+T03,Empty result: search for a nonexistent ID,Empty-state message shown,Dashboard code displays 'No applications match these filters.' when filtered list is empty,PASS,validation-evidence.txt; index.html empty-state logic
+T04,Constraint/filter case: select unknown status,No matching records; no incorrect records shown,No data rows match status=unknown; dashboard filter is limited to supplied statuses,PASS,validation-evidence.txt; status options in index.html

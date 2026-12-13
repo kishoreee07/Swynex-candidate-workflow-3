@@ -1,0 +1,9 @@
+Task 03 dashboard validation notes
+Dataset check: 24 records, columns=['application_id', 'role', 'status', 'submitted_date', 'reviewer_role']
+Status distribution: {'pending': 10, 'open': 9, 'closed': 5}
+T01: PASS - loaded 24 records from supplied synthetic practice CSV.
+T02: PASS - pending filter returns 10 records; each has status pending.
+T03: PASS - dashboard contains empty-state message when filters/search produce zero matches.
+T04: PASS - filter choices are restricted to all/pending/open/closed; unknown status produces no results.
+Evidence artifacts: index.html, practice-data.csv, validation-results.csv.
+Note: T03/T04 behavior is verified by reviewing the dashboard's implemented filter and empty-state logic; capture browser screenshots when demonstrating the dashboard.

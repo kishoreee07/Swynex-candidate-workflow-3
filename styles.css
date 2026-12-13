@@ -1,0 +1,191 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+  color: #1d2a3a;
+}
+
+header {
+  background: #142b4a;
+  color: white;
+  padding: 24px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 25px;
+}
+
+header p {
+  margin: 8px 0 0;
+  color: #cbd8e8;
+}
+
+main {
+  max-width: 1200px;
+  margin: 28px auto;
+  padding: 0 20px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 14px #10274612;
+}
+
+.stat-label {
+  color: #6a7788;
+  font-size: 13px;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 22px 0;
+}
+
+.filters input,
+.filters select {
+  padding: 12px;
+  border: 1px solid #ccd5e1;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+}
+
+.filters input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 18px;
+}
+
+.panel h2 {
+  margin-top: 0;
+  font-size: 19px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 12px 10px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+th {
+  color: #667487;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+tbody tr {
+  cursor: pointer;
+}
+
+tbody tr:hover,
+tbody tr.selected {
+  background: #edf5ff;
+}
+
+.status {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.pending {
+  background: #fff2d5;
+  color: #8a5b00;
+}
+
+.open {
+  background: #dff5e8;
+  color: #176b3b;
+}
+
+.closed {
+  background: #e8edf4;
+  color: #526174;
+}
+
+.detail {
+  line-height: 1.8;
+}
+
+.detail .field {
+  border-bottom: 1px solid #edf0f5;
+  padding: 8px 0;
+}
+
+.field span {
+  display: block;
+  color: #738095;
+  font-size: 12px;
+}
+
+.field strong {
+  font-size: 15px;
+}
+
+.empty {
+  padding: 25px;
+  color: #718096;
+  text-align: center;
+}
+
+.small {
+  font-size: 12px;
+  color: #718096;
+  margin-top: 15px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+@media (max-width: 800px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  header h1 {
+    font-size: 21px;
+  }
+}
